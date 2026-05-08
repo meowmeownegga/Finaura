@@ -49,15 +49,24 @@ To run this project locally on your machine:
 
 ## 📧 Email Configuration
 
-The "Get a Quote" form is currently hooked up to `devchat0003@gmail.com`. If you wish to change the receiving email address, simply update the endpoint URL in `quote.js`:
+The "Get a Quote" form is currently configured to send emails to `devchat0003@gmail.com`. To change this to your own email address, you need to update it in **two files**:
 
-```javascript
-// In quote.js
-const response = await fetch('https://formsubmit.co/ajax/YOUR_NEW_EMAIL@gmail.com', {
-  // ...
-});
-```
-*(Note: FormSubmit requires you to activate a new email address by clicking an activation link sent to the inbox upon the first submission).*
+1. **`quote.js`** (Line ~104)
+   Change the fetch URL in the AJAX request:
+   ```javascript
+   const response = await fetch('https://formsubmit.co/ajax/YOUR_EMAIL@example.com', {
+     // ...
+   });
+   ```
+
+2. **`quote.html`** (Line ~43)
+   Change the `action` attribute in the HTML form:
+   ```html
+   <form action="https://formsubmit.co/YOUR_EMAIL@example.com" method="POST" ...>
+   ```
+
+**Important Activation Step:** 
+The very first time you submit the form with a new email address, FormSubmit will hold the message and send an **Activation Email** to that inbox. You **must click the activation link** in that email before subsequent submissions will be delivered!
 
 ## 📄 License
 

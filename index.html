@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finaura AI Studio</title>
+    <meta name="description" content="Finaura AI Studio — Your collection, digitally styled. No shipping. No damage. No logistics. Just results.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <style>
+      @font-face{font-family:'Google Sans Flex';font-style:normal;font-weight:400 500;font-stretch:25% 150%;font-display:swap;src:url(https://fonts.gstatic.com/s/googlesansflex/v19/t5t2IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8LG572o.woff2) format('woff2');}
+      @font-face{font-family:'Google Symbols';font-style:normal;font-weight:300;font-display:block;src:url(https://fonts.gstatic.com/s/googlesymbols/v414/HhyqU5Ak9u-oMExPeInvcuEmPosC9zS3FYkFU68cPrjdKM1XMoDZlWmzc3IiWvF1R4oJxQmdBnupCeyl.woff2) format('woff2');}
+      .google-symbols{font-family:'Google Symbols';font-weight:normal;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;word-wrap:normal;direction:ltr;-webkit-font-feature-settings:'liga';-webkit-font-smoothing:antialiased;}
+    </style>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="brand">
+          <span class="brand-icon">▲</span>
+          Finaura <span class="brand-sub">AI Studio</span>
+        </a>
+        <div class="nav-links">
+          <a href="#process" class="nav-item">Process</a>
+          <a href="#gallery" class="nav-item">Gallery</a>
+          <a href="#features" class="nav-item">Why Us</a>
+          <a href="#contact" class="nav-item">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <a href="./quote.html" class="btn-dark">Get a Quote <span class="google-symbols btn-icon">arrow_forward</span></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Particle Canvas -->
+    <section class="hero-section">
+      <canvas id="confettiCanvas"></canvas>
+      <div class="hero-content">
+        <div class="hero-logo">
+          <span class="hero-logo-icon">▲</span>
+          <span>Finaura AI Studio</span>
+        </div>
+        <h1 class="hero-headline">
+          Your collection, digitally<br>styled with AI
+        </h1>
+        <div class="hero-cta">
+          <a href="./quote.html" class="btn-dark large">Get a Quote</a>
+          <a href="#process" class="btn-outline large">Explore the process</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem & Promise -->
+    <section class="section problem-promise reveal" id="promise">
+      <div class="inner">
+        <div class="glass-card problem-card">
+          <h2 class="section-label">THE PROBLEM</h2>
+          <ul class="check-list">
+            <li><span class="mark bad">✕</span> Shoots are expensive.</li>
+            <li><span class="mark bad">✕</span> Samples get lost or damaged.</li>
+            <li><span class="mark bad">✕</span> Weeks of waiting, endless logistics.</li>
+            <li><span class="mark bad">✕</span> One model, one look, limited imagination.</li>
+          </ul>
+        </div>
+        <div class="glass-card promise-card">
+          <h2 class="section-label accent">OUR PROMISE</h2>
+          <ul class="check-list">
+            <li><span class="mark good">✓</span> No studios.</li>
+            <li><span class="mark good">✓</span> No shipping.</li>
+            <li><span class="mark good">✓</span> No stress.</li>
+          </ul>
+          <p class="promise-tagline">Just pure, editorial-grade imagery at scale.</p>
+          <p class="guarantee accent">DELIVERED WITHIN 24 HOURS — OR IT'S ON US.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Process -->
+    <section id="process" class="section reveal">
+      <div class="inner">
+        <div class="section-header">
+          <h2 class="section-title">THE PROCESS</h2>
+          <p class="section-subtitle">Effortless. Precise. Beautiful.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="glass-card step-card">
+            <span class="step-num">01</span>
+            <h3>You Send the Look</h3>
+            <p>Upload a simple flat-lay photo of your garment.</p>
+          </div>
+          <div class="glass-card step-card">
+            <span class="step-num">02</span>
+            <h3>AI Creates the Vision</h3>
+            <p>Crafted by our elite prompt engineers and proprietary models.</p>
+          </div>
+          <div class="glass-card step-card">
+            <span class="step-num">03</span>
+            <h3>Editors Refine Detail</h3>
+            <p>Human touches applied so every pixel is perfected.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before & After Gallery -->
+    <section id="gallery" class="section reveal">
+      <div class="inner">
+        <div class="section-header">
+          <h2 class="section-title">BEFORE & AFTER</h2>
+          <p class="section-subtitle">Merge couture with code.</p>
+        </div>
+        <div class="comparison-grid">
+          <div class="compare-card glass-card">
+            <span class="compare-label">BEFORE</span>
+            <div class="img-wrapper"><img src="/before.png" alt="Flat lay garment" /></div>
+            <p class="caption">Flat-lay raw garment</p>
+          </div>
+          <div class="arrow-divider"><span class="google-symbols">arrow_forward</span></div>
+          <div class="compare-card glass-card">
+            <span class="compare-label">AFTER</span>
+            <div class="img-wrapper"><img src="/after.png" alt="High fashion editorial" /></div>
+            <p class="caption">Editorial-grade AI studio render</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us / Where You Shine -->
+    <section id="features" class="section reveal">
+      <div class="inner">
+        <div class="grid-2col">
+          <div class="feature-box">
+            <h2 class="section-label">WHY IT WORKS</h2>
+            <ul class="feature-list">
+              <li>Exceptional results at a fraction of the cost.</li>
+              <li>Turnaround that matches your pace — <strong>within 24 hours</strong>.</li>
+              <li>Limitless looks, diverse models, every aesthetic.</li>
+              <li>Zero logistics, zero risk — <strong>only perfection delivered</strong>.</li>
+            </ul>
+          </div>
+          <div class="feature-box">
+            <h2 class="section-label">WHERE YOU SHINE</h2>
+            <ul class="feature-list">
+              <li>Product listings that convert.</li>
+              <li>Social campaigns that stop the scroll.</li>
+              <li>Digital catalogues for global launches.</li>
+              <li>Influencer-style looks without the logistics.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Contact -->
+    <footer id="contact" class="section reveal">
+      <div class="inner">
+        <div class="glass-card contact-card">
+          <h2>READY FOR YOUR NEXT COLLECTION<br>TO HIT THE RUNWAY, VIRTUALLY?</h2>
+          <div class="contact-row">
+            <div class="contact-item">
+              <span class="google-symbols">call</span>
+              <p>+91 9123993358<br>+91 8697815996</p>
+            </div>
+            <div class="contact-item">
+              <span class="google-symbols">language</span>
+              <p><a href="#">finaura.ai</a></p>
+            </div>
+          </div>
+          <a href="./quote.html" class="btn-dark large">Get a Quote →</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Get a Quote — Finaura AI Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <style>
+      @font-face{font-family:'Google Sans Flex';font-style:normal;font-weight:400 500;font-stretch:25% 150%;font-display:swap;src:url(https://fonts.gstatic.com/s/googlesansflex/v19/t5t2IQcYNIWbFgDgAAzZ34auoVyXkJCOvp3SFWJbN5hF8LG572o.woff2) format('woff2');}
+      @font-face{font-family:'Google Symbols';font-style:normal;font-weight:300;font-display:block;src:url(https://fonts.gstatic.com/s/googlesymbols/v414/HhyqU5Ak9u-oMExPeInvcuEmPosC9zS3FYkFU68cPrjdKM1XMoDZlWmzc3IiWvF1R4oJxQmdBnupCeyl.woff2) format('woff2');}
+      .google-symbols{font-family:'Google Symbols';font-weight:normal;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;word-wrap:normal;direction:ltr;-webkit-font-feature-settings:'liga';-webkit-font-smoothing:antialiased;}
+    </style>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./quote.css" />
+  </head>
+  <body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav class="navbar scrolled">
+      <div class="nav-container">
+        <a href="./index.html" class="brand">
+          <span class="icon-brand gradient-text">▲</span>
+          FINAURA <span style="font-size:12px; opacity:0.7; font-weight:400; letter-spacing:1px; margin-left: 4px;">AI STUDIO</span>
+        </a>
+        <div class="nav-actions">
+          <a href="./index.html" class="btn-secondary-outline">← Back</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="quote-main">
+      <div class="quote-header reveal-anim">
+        <p class="form-eyebrow">START YOUR PROJECT</p>
+        <h1 class="quote-title">Get a <span class="gradient-text">Quote</span></h1>
+        <p class="quote-subtitle">Tell us about your collection. We'll get back to you within 2 hours.</p>
+      </div>
+
+      <div class="quote-wrapper reveal-anim">
+        <!-- Left Card: Form -->
+        <form action="https://formsubmit.co/devchat0003@gmail.com" method="POST" class="glass-card quote-form" id="quotaForm" novalidate>
+          <!-- Row 1 -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="e.g. Aryan Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="brand">Brand / Studio Name</label>
+              <input type="text" id="brand" placeholder="e.g. Kallu Couture" required />
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@brand.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" />
+            </div>
+          </div>
+
+          <!-- Row 3: Garment count -->
+          <div class="form-group full-width">
+            <label>Number of Garments</label>
+            <div class="chip-group" id="garmentChips">
+              <button type="button" class="chip" data-value="1-10">1–10</button>
+              <button type="button" class="chip" data-value="11-30">11–30</button>
+              <button type="button" class="chip" data-value="31-60">31–60</button>
+              <button type="button" class="chip active" data-value="60+">60+</button>
+            </div>
+          </div>
+
+          <!-- Row 4: style preference -->
+          <div class="form-group full-width">
+            <label>Preferred Style</label>
+            <div class="chip-group" id="styleChips">
+              <button type="button" class="chip active" data-value="editorial">Editorial</button>
+              <button type="button" class="chip" data-value="lifestyle">Lifestyle</button>
+              <button type="button" class="chip" data-value="catalogue">Catalogue</button>
+              <button type="button" class="chip" data-value="social">Social Media</button>
+            </div>
+          </div>
+
+          <!-- Row 5: message -->
+          <div class="form-group full-width">
+            <label for="message">Additional Notes</label>
+            <textarea id="message" rows="4" placeholder="Tell us about specific looks, themes, or deadlines..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span id="btn-label">Send Request</span>
+            <span class="google-symbols" id="btn-icon">send</span>
+          </button>
+
+          <!-- Success message (hidden by default) -->
+          <div class="success-msg" id="successMsg">
+            <span class="google-symbols" style="font-size:48px; color: #34d399;">check_circle</span>
+            <h3>You're all set!</h3>
+            <p>We'll be in touch within 2 hours. Get ready to see your collection come alive.</p>
+          </div>
+        </form>
+
+        <!-- Right Card: Summary -->
+        <aside class="glass-card quote-summary">
+          <h3 class="summary-title">What Happens Next</h3>
+          <ol class="steps-list">
+            <li>
+              <span class="step-num gradient-text">01</span>
+              <div>
+                <strong>We review your brief</strong>
+                <p>Our team analyses your garment types and desired aesthetic.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num gradient-text">02</span>
+              <div>
+                <strong>We send a custom quote</strong>
+                <p>Transparent pricing, no surprises. Reply in under 2 hours.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num gradient-text">03</span>
+              <div>
+                <strong>You send the flat-lays</strong>
+                <p>A simple photo upload is all we need to begin.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num gradient-text">04</span>
+              <div>
+                <strong>Receive editorial imagery</strong>
+                <p>High-fashion, AI-generated renders — within 24 hours.</p>
+              </div>
+            </li>
+          </ol>
+          <div class="summary-cta">
+            <span class="google-symbols">call</span>
+            <p>Prefer a call? <strong>+91 9123993358</strong></p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script type="module" src="./quote.js"></script>
+  </body>
+</html>
